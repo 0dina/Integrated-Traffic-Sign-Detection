@@ -1,4 +1,3 @@
-
 # 교통 표지 객체 검출을 위한 실제–합성 데이터 통합 학습
 
 **Integrated Learning for Traffic Sign Detection using Real and Synthetic Data**
@@ -20,6 +19,17 @@ We systematically compare real data, augmented real data, synthetic data, and **
 Both **single-stage detectors (YOLO series)** and a **two-stage detector (Faster R-CNN)** are evaluated to analyze architectural sensitivity to data diversity.
 
 ---
+
+## 저장소 구성과 재현 범위 (Repository contents)
+
+| 위치 | 내용 |
+| --- | --- |
+| [results/](results/) | 모델별 Precision·Recall·F1 및 mAP 비교 그림 |
+| [dataset/DATASET_LICENSE.md](dataset/DATASET_LICENSE.md) | 데이터 사용 조건 안내 |
+
+이 저장소는 연구 설명과 결과 그림을 제공하는 공개 자료 묶음입니다. 현재 학습·평가 스크립트와 전체 학습 데이터는 포함되어 있지 않으므로, 이 저장소만 clone하여 실험을 다시 실행할 수는 없습니다.
+
+This public snapshot contains the study description, result figures and dataset-use notice. Training/evaluation code and the full training data are not included.
 
 ## 연구 목적 (Objectives)
 
@@ -135,4 +145,3 @@ Both **single-stage detectors (YOLO series)** and a **two-stage detector (Faster
 
 This work empirically demonstrates that **synthetic data alone is insufficient**, but when combined with real data, it effectively regularizes the learned representation toward the real-world domain.
 The findings provide practical guidance for data-efficient training in resource-constrained environments.
-
