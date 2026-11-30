@@ -1,0 +1,9 @@
+# Local files and generated artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log
